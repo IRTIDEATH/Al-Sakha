@@ -6,6 +6,11 @@ export interface SkillBadgeIconInterface {
 
 export const skillBadgeIcon: SkillBadgeIconInterface[] = [
   {
+    name: "Fedora",
+    icon: "simple-icons:fedora",
+    link: "https://fedoraproject.org",
+  },
+  {
     name: "Zed",
     icon: "simple-icons:zedindustries",
     link: "https://zed.dev",

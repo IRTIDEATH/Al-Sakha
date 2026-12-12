@@ -28,6 +28,6 @@ export const inspirationLink: InspirationLinkInterface[] = [
   {
     label: "Growtopia fandom wiki samille's soul",
     href: "https://growtopia.fandom.com/wiki/Samille%27s_Soul_Abductor",
-    title: "samille's soul",
+    title: "samille's soul a",
   },
 ];

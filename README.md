@@ -26,7 +26,7 @@ This is a list of the various technologies used to build this website:
 
 
 ## Thanks to
-- [pow.kim](https://pow.kim/)
+- [pow.kim](https://pow.noval.me)
 - [byranrkh.my.id](https://www.byanrkh.my.id/)
 - [edqe.me](https://edqe.me/)
 - [zetamin](https://www.pixiv.net/en/artworks/112555482)

@@ -16,10 +16,10 @@ const jsonLd = {
   "@type": "Person",
   name: "Irtideath",
   url: "https://irtideath.engineer",
-  jobTitle: "Design Engineer",
+  jobTitle: "Engineer",
   image: "https://irtideath.engineer/opengraph-image.png",
   description: "gray, cozy as a cat taking a nap.",
-  knowsAbout: ["Web Development", "Graphic Design", "Video Editing", "Writing"],
+  knowsAbout: ["Web Development", "Writing"],
   sameAs: ["https://github.com/IRTIDEATH"],
 };
 

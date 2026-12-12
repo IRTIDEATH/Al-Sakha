@@ -6,8 +6,8 @@ const TitleSection = () => {
     <header>
       <h1 className="mb-6 font-medium text-3xl">coding result</h1>
       <p className="mb-6 w-full text-start text-[16px] text-zeta">
-        echoes of my keyboard. a collection of logic created to define my
-        perspective. it dawned on me that i <CoffeeText>might</CoffeeText> be
+        echoes of my keyboard. a <CoffeeText>collection</CoffeeText> of logic
+        created to define my perspective. it dawned on me that i might be
         useful, even just a little...
       </p>
       <Divider className="md:mb-0" />

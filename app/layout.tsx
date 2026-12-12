@@ -23,9 +23,9 @@ const schoolBell = Schoolbell({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://irtideath.engineer"),
-  title: "Irtideath | npc",
+  title: "Irtideath | perhaps",
   description:
-    "gray, cozy as a cat taking a nap. just an ordinary npc and dumb in math, you can call me al sakha. i never imagined myself in the field of programming.",
+    "gray, cozy as a cat taking a nap. i never imagined myself in field of programming. now focusing on website development.",
   keywords: [
     "software engineer",
     "web developer",
@@ -36,21 +36,16 @@ export const metadata: Metadata = {
     "portfolio",
     "portfolio website",
     "irtideath portfolio",
-    "al sakha portfolio",
     "irtideath portfolio website",
-    "al sakha portfolio website",
     "personal blog",
     "articles",
     "design engineer",
-    "npc",
-    "hanya angin lewat",
-    "al sakha",
     "irtideath",
     "vestia zeta",
     "vestia",
     "zeta",
     "cat",
-    "iya, when yh",
+    "when yh",
     "gray",
     "cozy",
     "yasudahlah",
@@ -62,7 +57,7 @@ export const metadata: Metadata = {
     },
   ],
   openGraph: {
-    title: "Irtideath | npc",
+    title: "Irtideath | perhaps",
     description: "gray, cozy as a cat taking a nap.",
     url: "https://irtideath.engineer",
     siteName: "irtideath.engineer",
