@@ -12,7 +12,11 @@ const WorkExperienceSection = () => {
         career, able to work on projects independently or collaboratively in a
         team.
       </p>
-      <div className="flex flex-col gap-6">
+      <div className="relative flex flex-col gap-6">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute top-11.25 bottom-2.5 left-full ml-2 hidden w-4 border-foreground border-y border-r md:block"
+        />
         {internships.map((item, index) => (
           <div
             key={index}
