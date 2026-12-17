@@ -6,8 +6,8 @@ const NotFound = () => {
     <div className="mt-12 flex flex-col items-center justify-center space-y-8 text-center">
       <div className="relative">
         <Image
-          src="/jetaa2.webp"
-          alt="zeta mangap"
+          src="/zetaminmelet.png"
+          alt="Zetamin Moonia"
           priority
           unoptimized
           className="object-contain"

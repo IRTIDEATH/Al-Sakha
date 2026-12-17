@@ -34,11 +34,11 @@ const HeroSection = () => {
             }}
           >
             <Image
-              src="/vestia-zeta.webp"
-              alt="Vestia Zeta"
+              src="/jetaa2.png"
+              alt="Zetamin Moonia"
               priority
-              width={240}
-              height={240}
+              width={140}
+              height={140}
               unoptimized
               className="object-cover"
             />

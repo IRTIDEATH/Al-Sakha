@@ -142,7 +142,7 @@ export const projects: ProjectInterface[] = [
     view: "https://teremis.pages.dev",
     description:
       "a web platform for a custom acrylic keychain studio. designed to reflect a clean, modern, and precise brand identity. its primary focus is to make it easy for customers to understand our production services.",
-    about: "landing page",
+    about: "personal",
     technologies: [
       {
         name: "Astro",
