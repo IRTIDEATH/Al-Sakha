@@ -73,32 +73,6 @@ export const projects: ProjectInterface[] = [
     ],
   },
   {
-    image: "/project/zectimg.webp",
-    name: "Zect Portfolio",
-    description: "modified nordtheme into a web portfolio called zect.",
-    view: "https://zect.vercel.app/",
-    github: "https://github.com/IRTIDEATH/Zect",
-    about: "personal",
-    technologies: [
-      {
-        name: "Javascript",
-        icon: "simple-icons:javascript",
-      },
-      {
-        name: "Next.js",
-        icon: "simple-icons:nextdotjs",
-      },
-      {
-        name: "Tailwind CSS",
-        icon: "simple-icons:tailwindcss",
-      },
-      {
-        name: "Shadcn/ui",
-        icon: "simple-icons:shadcnui",
-      },
-    ],
-  },
-  {
     image: "/project/hadirinimg.webp",
     name: "Hadirin",
     description:
