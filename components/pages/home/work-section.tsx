@@ -25,9 +25,7 @@ const WorkExperienceSection = () => {
             <article className="flex flex-col gap-0.5">
               <h3 className="font-geist font-medium text-foreground text-lg">
                 <Link
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  href={item.link}
+                  href={`/works/${item.slug}`}
                   className="group inline-flex w-fit items-end gap-1"
                 >
                   {item.company}

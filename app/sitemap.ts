@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { internships } from "@/constants/internship";
 import { getBlogs } from "./writings/fetchers";
 
 const BASE_URL = "https://irtideath.engineer";
@@ -36,7 +37,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticRoutes = getStaticRoutes();
 
-  return [...staticRoutes, ...blogRoutes];
+  const workRoutes = internships.map((work) => ({
+    url: `${BASE_URL}/works/${work.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticRoutes, ...workRoutes, ...blogRoutes];
 }
 
 function getStaticRoutes(): MetadataRoute.Sitemap {
