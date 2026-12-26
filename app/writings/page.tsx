@@ -47,7 +47,7 @@ export default async function Page() {
               <h2 className="font-medium text-xl">
                 <Link
                   href={`/writings/${item.slug}`}
-                  className="group inline-flex items-end gap-1"
+                  className="group inline-flex items-end gap-1 underline"
                 >
                   {item.frontmatter.title}
                   <span className="relative inline-block h-5 w-5 overflow-hidden">

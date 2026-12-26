@@ -18,13 +18,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
   },
-  keywords: [
-    "irtideath projects",
-    "personal projects",
-    "internship projects",
-    "competition projects",
-    "freelance projects",
-  ],
+  keywords: ["irtideath projects", "personal projects", "freelance projects"],
   alternates: { canonical: "/projects" },
 };
 

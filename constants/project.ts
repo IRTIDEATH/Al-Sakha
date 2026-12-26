@@ -12,67 +12,6 @@ interface ProjectInterface {
 
 export const projects: ProjectInterface[] = [
   {
-    image: "/project/pancarimaimg.webp",
-    name: "Pancarima",
-    description:
-      "pancarima is a website that provides information related to tourist attractions in indonesia. created during the sagasitas february 2024 competition.",
-    view: "https://pancarima.vercel.app/",
-    about: "competition",
-    technologies: [
-      {
-        name: "Javascript",
-        icon: "simple-icons:javascript",
-      },
-      {
-        name: "React.js",
-        icon: "simple-icons:react",
-      },
-      {
-        name: "Three.js",
-        icon: "simple-icons:threedotjs",
-      },
-      {
-        name: "Tailwind CSS",
-        icon: "simple-icons:tailwindcss",
-      },
-      {
-        name: "GSAP",
-        icon: "simple-icons:gsap",
-      },
-    ],
-  },
-  {
-    image: "/project/zentraimg.webp",
-    name: "ZentraHealth",
-    description:
-      "zentrahealth is a website that provides information related to a healthy lifestyle. created during the sagasitas august 2024 competition.",
-    view: "https://zentrahealth.vercel.app/",
-    github: "https://github.com/IRTIDEATH/ZentraHealth",
-    about: "competition",
-    technologies: [
-      {
-        name: "Javascript",
-        icon: "simple-icons:javascript",
-      },
-      {
-        name: "React.js",
-        icon: "simple-icons:react",
-      },
-      {
-        name: "Three.js",
-        icon: "simple-icons:threedotjs",
-      },
-      {
-        name: "Tailwind CSS",
-        icon: "simple-icons:tailwindcss",
-      },
-      {
-        name: "Motion",
-        icon: "devicon:motion",
-      },
-    ],
-  },
-  {
     image: "/project/hadirinimg.webp",
     name: "Hadirin",
     description:
